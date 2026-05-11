@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<title>Product</title>
+<link rel="stylesheet" href="product.css">
+</head>
+
+<body>
+
+<div class="top-bar">
+    <div>📞 +91-1234567890</div>
+    
+    <div class="aa">✉ Support@petpalooza.com</div>
+</div>
+
+<div class="navbar">
+
+    <div class="nav-row1">
+<div class="logo">
+    <div class="paw-logo">
+        <span class="paw">🐾</span>
+        
+    </div>
+    <div class="logo-text">PetPalooza</div>
+</div>
+        
+
+        <div class="search-box">
+            <input type="text" placeholder="Search for products">
+        </div>
+
+        <div class="right-menu">
+            <a href="Home.html">Home</a>
+            <a href="About.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Log In</a>
+
+            <div class="cart">
+                <a href="cart.html">🛒 Cart</a>
+                <div class="badge">1</div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="nav-row2">
+        <a href="Dog.html">Dog ▾</a>
+        <a href="c1.html">Cat ▾</a>
+        <a href="spet.html">Small pets ▾</a>
+        <a href="pet-services.html">Pet Service ▾</a>
+        <a href="#">Shop by Brand ▾</a>
+        <a href="#">Shop by Breed ▾</a>
+        <a href="cv.html">Consult a Vet</a>
+    </div>
+
+</div>
+<div class="container">
+  
+  <!-- LEFT IMAGE -->
+  <div class="left">
+    <img id="productImg" src="image (20).png" alt="">
+  </div>
+
+  <!-- RIGHT DETAILS -->
+  <div class="right">
+    <h2 id="productName">Catit Groovy Fish contain</h2><br>
+    <p id="productDesc">
+Coupon code: 92921<br>
+Brand: Zoe<br>
+Quality sources of protein, including turkey and eggs, are at the foundation of
+this recipe. It's what they are paired with, that makes Zoe different. From
+"superfoods" like quinoa and berries to healthy fats and probiotics, Zoë dog
+food is created with carefully selected ingredients to offer pet parents a
+healthier option and pets a flavorful dish they can enjoy.<br>
+. MADE IN CANADA<br>
+. HEALTHY GRAINS: Quinoa, oats & barle<br>
+Importer name- Maple pets international pvt Itd<br>
+Impoter Address- 792,Dwarkapuri, Indore (M.P.)<br>
+Per gram price- 0.849₹<br>
+Manufactured by- Omni pet nutrition BC,CANADA<br>
+</p><br>
+    <h3 id="productPrice">
+        MRP: ₹ 599.00 Inclusive of all taxes
+    </h3>
+
+    <div class="qty">
+      <button onclick="changeQty(-1)">-</button>
+      <span id="qty">1</span>
+      <button onclick="changeQty(1)">+</button>
+    </div>
+
+    <div class="buttons">
+       <button class="cart" onclick="addToCart()">Add to Cart</button> 
+      
+      <button class="buy">Buy Now</button>
+    </div>
+  </div>
+
+</div>
+
+<div class="review-box">
+
+  <h2>Customer Reviews</h2>
+
+  <!-- ⭐ Rating -->
+  <div class="stars">
+  <span class="star" onclick="setRating(1)">★</span>
+  <span class="star" onclick="setRating(2)">★</span>
+  <span class="star" onclick="setRating(3)">★</span>
+  <span class="star" onclick="setRating(4)">★</span>
+  <span class="star" onclick="setRating(5)">★</span>
+</div>
+
+  <!-- Review -->
+  <textarea id="reviewText" placeholder="Your Review"></textarea>
+
+  <input type="text" id="name" placeholder="Your Name">
+  <input type="email" id="email" placeholder="Your Email">
+
+  <button onclick="submitReview()">Submit</button>
+
+</div>
+
+<!-- Display Reviews -->
+<div id="reviewList"></div>
+<footer class="footer">
+
+   <div class="footer-logo">
+    <div class="paw-logo">
+        <span class="paw">🐾</span>
+        
+    </div>
+    <div class="logo-text">PetPalooza</div>
+</div>
+
+    <div class="footer-container">
+
+        <!-- Column 1 -->
+        <div>
+            <h3>PetPalooza</h3>
+            <ul>
+               <li><a href="About.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="#">Shop</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">FAQ</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 2 -->
+        <div>
+            <h3>Categories</h3>
+            <ul>
+                <li><a href="#">Dog</a></li>
+                <li><a href="#">Cat</a></li>
+                <li><a href="#">Fish</a></li>
+                <li><a href="#">Rats</a></li>
+                <li><a href="#">Rabbits</a></li>
+                <li><a href="#">Hamsters</a></li>
+                <li><a href="#">Guinea pigs</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 3 -->
+        <div>
+            <h3>Support</h3>
+            <ul>
+                <li><a href="#">Privacy policy</a></li>
+                <li><a href="#">Refund & returns policy</a></li>
+                <li><a href="#">Shipping policy</a></li>
+                <li><a href="#">Terms & conditions</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 4 -->
+        <div>
+            <h3>Follow</h3>
+            <div class="social-icons">
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-youtube"></i>
+                <i class="fab fa-whatsapp"></i>
+            </div>
+
+            <h3>Get in Touch</h3>
+            <p>Call: +91-1234567890</p>
+            <p>Email: support@petpalooza.com</p>
+        </div>
+
+        <!-- Column 5 -->
+        <div class="subscribe">
+            <h3>For Subscribe,</h3>
+            <input type="email" placeholder="Email">
+            <button>Subscribe Now</button>
+        </div>
+
+    </div>
+
+</footer>
+<script src="product.js"></script>
+</body>
+</html>

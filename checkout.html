@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout</title>
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="checkout.css">
+</head>
+
+<body>
+    <div class="top-bar">
+        <div>📞 +91-1234567890</div>
+
+        <div class="aa">✉ Support@petpalooza.com</div>
+    </div>
+
+    <div class="navbar">
+
+        <div class="nav-row1">
+            <div class="logo">
+                <div class="paw-logo">
+                    <span class="paw">🐾</span>
+
+                </div>
+                <div class="logo-text">PetPalooza</div>
+            </div>
+
+
+            <div class="search-box">
+                <input type="text" placeholder="Search for products">
+            </div>
+
+            <div class="right-menu">
+                <a href="Home.html">Home</a>
+                <a href="About.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="login.html">Log In</a>
+
+                <div class="cart">
+                    <a href="cart.html">🛒 Cart</a>
+                    <div class="badge">1</div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="nav-row2">
+            <a href="Dog.html">Dog ▾</a>
+            <a href="c1.html">Cat ▾</a>
+            <a href="spet.html">Small pets ▾</a>
+            <a href="pet-services.html">Pet Service ▾</a>
+            <a href="#">Shop by Brand ▾</a>
+            <a href="#">Shop by Breed ▾</a>
+            <a href="cv.html">Consult a Vet</a>
+        </div>
+
+    </div>
+
+
+    <div class="checkout-container">
+
+        <!-- LEFT FORM -->
+        <div class="checkout-form">
+
+            <h2>Checkout</h2>
+
+            <h3>Contact</h3>
+
+            <input id="email" type="email" placeholder="Email (for order updates)">
+
+            <label class="checkbox">
+                <input type="checkbox">
+                Send me order updates and offers
+            </label>
+
+            <h3>Delivery</h3>
+
+            <input id="country" type="text" placeholder="Country/Region">
+
+            <div class="two-col">
+                <input id="firstname" type="text" placeholder="First name">
+                <input id="lastname" type="text" placeholder="Last name">
+            </div>
+
+            <input id="address" type="text" placeholder="Address">
+            <input id="apartment" type="text" placeholder="Apartment, suite (optional)">
+
+            <div class="three-col">
+                <input id="city" type="text" placeholder="City">
+                <input id="state" type="text" placeholder="State">
+                <input id="pincode" type="text" placeholder="Pincode">
+            </div>
+
+            <input id="phone" type="text" placeholder="Phone">
+
+            <label class="checkbox">
+                <input type="checkbox">
+                Save this information for next time
+            </label>
+
+            <h3>Choose your payment method</h3>
+
+            <div class="payment">
+                <input type="radio" name="pay" checked>
+                Secure transaction (UPI, Cards, Wallets)
+            </div>
+
+            <div class="payment">
+                <input type="radio" name="pay">
+                Cash on Delivery
+            </div>
+            <button class="order-btn" onclick="placeOrder()">Order Now</button>
+            
+
+        </div>
+
+
+        <!-- RIGHT SUMMARY -->
+
+        <div class="order-summary">
+
+            <h3>Order summary</h3>
+
+            <div id="orderItems"></div>
+
+            <div class="coupon">
+                <input type="text" id="couponInput" placeholder="Discount code or gift card">
+<button onclick="applyCoupon()">Apply</button>
+            </div>
+
+            <hr>
+
+            <p>Subtotal ₹ <span id="subtotal"></span></p>
+            <p>Shipping ₹ 99</p>
+
+            <hr>
+
+            <h2>Total ₹ <span id="total"></span></h2>
+
+        </div>
+
+    </div>
+    <footer class="footer">
+
+        <div class="footer-logo">
+            <div class="paw-logo">
+                <span class="paw">🐾</span>
+
+            </div>
+            <div class="logo-text">PetPalooza</div>
+        </div>
+
+        <div class="footer-container">
+
+            <!-- Column 1 -->
+            <div>
+                <h3>PetPalooza</h3>
+                <ul>
+                    <li><a href="About.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 2 -->
+            <div>
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="#">Dog</a></li>
+                    <li><a href="#">Cat</a></li>
+                    <li><a href="#">Fish</a></li>
+                    <li><a href="#">Rats</a></li>
+                    <li><a href="#">Rabbits</a></li>
+                    <li><a href="#">Hamsters</a></li>
+                    <li><a href="#">Guinea pigs</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3 -->
+            <div>
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Privacy policy</a></li>
+                    <li><a href="#">Refund & returns policy</a></li>
+                    <li><a href="#">Shipping policy</a></li>
+                    <li><a href="#">Terms & conditions</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4 -->
+            <div>
+                <h3>Follow</h3>
+                <div class="social-icons">
+                    <i class="fab fa-facebook"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-youtube"></i>
+                    <i class="fab fa-whatsapp"></i>
+                </div>
+
+                <h3>Get in Touch</h3>
+                <p>Call: +91-1234567890</p>
+                <p>Email: support@petpalooza.com</p>
+            </div>
+
+            <!-- Column 5 -->
+            <div class="subscribe">
+                <h3>For Subscribe,</h3>
+                <input type="email" placeholder="Email">
+                <button>Subscribe Now</button>
+            </div>
+
+        </div>
+    </footer>
+    <script src="checkout.js"></script>
+
+</body>
+
+</html>

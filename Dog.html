@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="c1.css">
+</head>
+
+<body>
+
+    <div class="top-bar">
+        <div>📞 +91-1234567890</div>
+
+        <div class="aa">✉ Support@petpalooza.com</div>
+    </div>
+
+    <div class="navbar">
+
+        <div class="nav-row1">
+            <div class="logo">
+                <div class="paw-logo">
+                    <span class="paw">🐾</span>
+
+                </div>
+                <div class="logo-text">PetPalooza</div>
+            </div>
+
+
+            <div class="search-box">
+  <input type="text" id="headerSearch" placeholder="Search for products" onkeyup="headerSearch()">
+</div>
+
+            <div class="right-menu">
+                <a href="Home.html">Home</a>
+                <a href="About.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="login.html">Log In</a>
+
+                <div class="cart">
+                    <a href="cart.html">🛒 Cart</a>
+                    <div class="badge">1</div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="nav-row2">
+            <a href="Dog.html">Dog ▾</a>
+            <a href="c1.html">Cat ▾</a>
+            <a href="spet.html">Small pets ▾</a>
+            <a href="pet-services.html">Pet Service ▾</a>
+            <a href="#">Shop by Brand ▾</a>
+            <a href="#">Shop by Breed ▾</a>
+            <a href="cv.html">Consult a Vet</a>
+        </div>
+
+    </div>
+
+
+    <link rel="stylesheet" href="c1.css">
+    </head>
+
+    <body>
+        <section class="cat-page">
+
+            <!-- LEFT SIDE -->
+            <div class="sidebar">
+
+                <div class="filter-box">
+
+                    <button class="filter-btn" onclick="toggleDropdown()">Filters ▼</button>
+
+                    <div id="filterDropdown" class="dropdown">
+                        <p onclick="filterProducts('all')">All</p>
+                        <p onclick="filterProducts('treat')">Treats</p>
+                        <p onclick="filterProducts('combo')">Combo</p>
+                    </div>
+
+                </div><br><br>
+                <h3>Top Deals</h3><br>
+
+                <div class="top-deals">
+
+                    <img src="p2.png">
+                    <strong>Stress- Free Summer</strong>
+                    <p>Keep your Dog calm along all season</p><br>
+                    <img src="t3.png">
+                    <strong>Toys</strong>
+                    <p>All types of are available</p><br>
+                    <img src="p1.png">
+                    <strong>Dog & Camb</strong>
+                    <p>Taking them on a road trip, visiting dog-friendly beaches</p><br><br>
+                    <img src="g2.png">
+                    <strong>Training</strong>
+                    <p>All types of training are available</p><br>
+                    <img src="n1.png">
+                    <strong>Natural Food</strong>
+                    <p>Make your dog more healthy</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT SIDE -->
+            <div class="product-area">
+
+                <div class="product-header">
+
+                    <h2>Dog</h2>
+                    <input type="text" id="searchInput" placeholder="Search products..." onkeyup="searchProducts()">
+                    <select id="sort">
+
+                        <option value="default">Sort By</option>
+                        <option value="low">Price Low</option>
+                        <option value="high">Price High</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="products" id="productContainer">
+
+                    <!-- PRODUCT CARD -->
+
+                    <div class="card" data-price="485" data-category="treat">
+
+                        <img src="acp1.png">
+
+                        <h4 class="product-name">Turkey Chickpeas & Sweet Potato Small Breed</h4>
+
+                        <p class="price">₹345</p>
+                        <button class="cart" onclick="window.location.href='product.html'">
+                            Add to Cart
+                        </button>
+
+
+                    </div>
+
+
+                    <div class="card" data-price="309" data-category="treat">
+
+                        <img src="acp2.png">
+
+                        <h4 class="product-name">Zoodle Adult Dog Wet Food</h4>
+
+                        <p class="price">₹40</p>
+
+                        <button class="cart" onclick="window.location.href='pp2.html'">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+
+                    <div class="card" data-price="1999" data-category="combo">
+
+                        <img src="acp3.png">
+
+                        <h4 class="product-name">Kennel Kitchen Dry Dog Food</h4>
+
+                        <p class="price">₹359</p>
+
+                        <button class="cart" onclick="window.location.href='pp3.html'">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                    <!-- PRODUCT CARD -->
+
+                    <div class="card" data-price="570" data-category="treat">
+
+                        <img src="acp4.png">
+
+                        <h4 class="product-name">Drools Puppy Dog Food Chicken & Egg</h4>
+
+                        <p class="price">₹265</p>
+
+                        <button class="cart" onclick="window.location.href='pp4.html'">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+
+                    <div class="card" data-price="309" data-category="treat">
+
+                        <img src="acp5.png">
+
+                        <h4 class="product-name">Pedigree Adult & Puppy Dog Food</h4>
+
+                        <p class="price">₹400</p>
+
+                        <button class="cart" onclick="window.location.href='pp5.html'">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+
+                    <div class="card" data-price="1999" data-category="combo">
+
+                        <img src="image (14).png">
+
+                        <h4 class="product-name">Drools Dog Spike Hard Ball Toy</h4>
+
+                        <p class="price">₹165</p>
+
+                        <button class="cart" onclick="window.location.href='pp6.html'">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                    <!-- PRODUCT CARD -->
+
+                    <div class="card" data-price="284" data-category="treat">
+
+                        <img src="image (15).png">
+
+                        <h4 class="product-name">Natural Training Treats Chicken Flavor</h4>
+
+                        <p class="price">₹250</p>
+
+                        <button class="cart" onclick="window.location.href='pp7.html'">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+
+                    <div class="card" data-price="309" data-category="treat">
+
+                        <img src="image (16).png">
+
+                        <h4 class="product-name">Himalaya Digyton Plus Syrup</h4>
+
+                        <p class="price">₹190</p>
+
+                        <button class="cart" onclick="window.location.href='pp8.html'">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+
+                    <div class="card" data-price="1999" data-category="combo">
+
+                        <img src="image (17).png">
+
+                        <h4 class="product-name">JerHigh Chicken Sticks</h4>
+
+                        <p class="price">₹125</p>
+
+                        <button class="cart" onclick="window.location.href='pp9.html'">
+                            Add to Cart
+                        </button>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer class="footer">
+
+            <div class="footer-logo">
+                <div class="paw-logo">
+                    <span class="paw">🐾</span>
+
+                </div>
+                <div class="logo-text">PetPalooza</div>
+            </div>
+
+            <div class="footer-container">
+
+                <!-- Column 1 -->
+                <div>
+                    <h3>PetPalooza</h3>
+                    <ul>
+                        <li><a href="About.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Shop</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 2 -->
+                <div>
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="#">Dog</a></li>
+                        <li><a href="#">Cat</a></li>
+                        <li><a href="#">Fish</a></li>
+                        <li><a href="#">Rats</a></li>
+                        <li><a href="#">Rabbits</a></li>
+                        <li><a href="#">Hamsters</a></li>
+                        <li><a href="#">Guinea pigs</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3 -->
+                <div>
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#">Privacy policy</a></li>
+                        <li><a href="#">Refund & returns policy</a></li>
+                        <li><a href="#">Shipping policy</a></li>
+                        <li><a href="#">Terms & conditions</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4 -->
+                <div>
+                    <h3>Follow</h3>
+                    <div class="social-icons">
+                        <i class="fab fa-facebook"></i>
+                        <i class="fab fa-instagram"></i>
+                        <i class="fab fa-youtube"></i>
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+
+                    <h3>Get in Touch</h3>
+                    <p>Call: +91-1234567890</p>
+                    <p>Email: support@petpalooza.com</p>
+                </div>
+
+                <!-- Column 5 -->
+                <div class="subscribe">
+                    <h3>For Subscribe,</h3>
+                    <input type="email" placeholder="Email">
+                    <button>Subscribe Now</button>
+                </div>
+            </div>
+        </footer>
+        <script src="c1.js"></script>
+    </body>
+
+</html>

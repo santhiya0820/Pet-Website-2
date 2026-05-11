@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <div class="top-bar">
+        <div>📞 +91-1234567890</div>
+
+        <div class="aa">✉ Support@petpalooza.com</div>
+    </div>
+
+    <div class="navbar">
+
+        <div class="nav-row1">
+            <div class="logo">
+                <div class="paw-logo">
+                    <span class="paw">🐾</span>
+
+                </div>
+                <div class="logo-text">PetPalooza</div>
+            </div>
+
+
+            <div class="search-box">
+                <input type="text" placeholder="Search for products">
+            </div>
+
+            <div class="right-menu">
+                <a href="Home.html">Home</a>
+                <a href="About.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="login.html">Log In</a>
+
+                <div class="cart">
+                    <a href="cart.html">🛒 Cart</a>
+                    <div class="badge">1</div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="nav-row2">
+            <a href="Dog.html">Dog ▾</a>
+            <a href="c1.html">Cat ▾</a>
+            <a href="spet.html">Small pets ▾</a>
+            <a href="pet-services.html">Pet Service ▾</a>
+            <a href="#">Shop by Brand ▾</a>
+            <a href="#">Shop by Breed ▾</a>
+            <a href="cv.html">Consult a Vet</a>
+        </div>
+
+    </div>
+    <p class="breadcrumb">Home / Log in</p>
+    <!-- Header here -->
+
+    <section class="account">
+
+        <h1>Account</h1>
+
+        <div class="account-container">
+
+            <!-- RETURNING CUSTOMER -->
+
+            <div class="login-box">
+
+                <h2>Returning customer</h2>
+
+                <label>Email</label>
+                <input type="email">
+
+                <label>Password</label>
+                <input type="password">
+
+                <button class="login-btn">Log in</button>
+
+                <p class="forgot">Forget your password?</p>
+
+            </div>
+
+
+            <!-- NEW CUSTOMER -->
+
+            <div class="register-box">
+
+                <h2>New customer</h2>
+
+                <p>
+                    Register with us for a faster checkout,
+                    to track the status of your order and more.
+                </p>
+
+                <!-- Create Account Button -->
+                <button onclick="openModal()" class="create-btn">Create an account</button>
+
+
+                <!-- REGISTER MODAL -->
+
+                <div id="registerModal" class="modal">
+
+                    <div class="modal-content">
+
+                        <span class="close" onclick="closeModal()">×</span>
+
+                        <h2>Sign up for a free account at Petpalooza</h2>
+
+                        <label>First Name</label>
+                        <input type="text">
+
+                        <label>Last Name</label>
+                        <input type="text">
+
+                        <label>Email</label>
+                        <input type="email">
+
+                        <label>Password</label>
+                        <input type="password">
+                        <button class="register-btn" onclick="goHome()">
+                            Create an account
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer class="footer">
+
+        <div class="footer-logo">
+            <div class="paw-logo">
+                <span class="paw">🐾</span>
+
+            </div>
+            <div class="logo-text">PetPalooza</div>
+        </div>
+
+        <div class="footer-container">
+
+            <!-- Column 1 -->
+            <div>
+                <h3>PetPalooza</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 2 -->
+            <div>
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="#">Dog</a></li>
+                    <li><a href="#">Cat</a></li>
+                    <li><a href="#">Fish</a></li>
+                    <li><a href="#">Rats</a></li>
+                    <li><a href="#">Rabbits</a></li>
+                    <li><a href="#">Hamsters</a></li>
+                    <li><a href="#">Guinea pigs</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3 -->
+            <div>
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Privacy policy</a></li>
+                    <li><a href="#">Refund & returns policy</a></li>
+                    <li><a href="#">Shipping policy</a></li>
+                    <li><a href="#">Terms & conditions</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4 -->
+            <div>
+                <h3>Follow</h3>
+                <div class="social-icons">
+                    <i class="fab fa-facebook"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-youtube"></i>
+                    <i class="fab fa-whatsapp"></i>
+                </div>
+
+                <h3>Get in Touch</h3>
+                <p>Call: +91-1234567890</p>
+                <p>Email: support@petpalooza.com</p>
+            </div>
+
+            <!-- Column 5 -->
+            <div class="subscribe">
+                <h3>For Subscribe,</h3>
+                <input type="email" placeholder="Email">
+                <button>Subscribe Now</button>
+            </div>
+
+        </div>
+
+    </footer>
+    <script src="login.js"></script>
+</body>
+
+</html>
